@@ -25,3 +25,10 @@ Leon Fayer, **Performance 101: So you want to use a database**
 David Golden, **Practical Consistency**
 -----
 [dagolden.com: Practical Consistency](http://www.dagolden.com/wp-content/uploads/2016/04/Practical-Consistency-DCBPW2016.pdf)
+
+-----
+Doug Bell, **Introduction to Rex**
+-----
+
+[Introduction to Rex](http://preaction.github.io/Introduction-to-Rex/)
+[Import::Base](http://preaction.github.io/Import-Base-Talk/)
