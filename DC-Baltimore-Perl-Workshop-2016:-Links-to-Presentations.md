@@ -32,3 +32,9 @@ Doug Bell, **Introduction to Rex**
 
 * [Introduction to Rex](http://preaction.github.io/Introduction-to-Rex/)
 * [Import::Base](http://preaction.github.io/Import-Base-Talk/)
+
+-----
+Stephen Belcher, **Intro to Git**
+-----
+
+[SpeakerDeck](https://speakerdeck.com/sycobuny/intro-to-git)
