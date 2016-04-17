@@ -20,3 +20,8 @@ Leon Fayer, **Performance 101: So you want to use a database**
 -----
 
 [Omniti blog: Using Writeable CTEs to Improve Performance](https://omniti.com/seeds/writable-ctes-improve-performance)
+
+-----
+David Golden, **Practical Consistency**
+-----
+[dagolden.com: Practical Consistency](http://www.dagolden.com/wp-content/uploads/2016/04/Practical-Consistency-DCBPW2016.pdf)
