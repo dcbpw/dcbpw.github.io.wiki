@@ -30,5 +30,5 @@ David Golden, **Practical Consistency**
 Doug Bell, **Introduction to Rex**
 -----
 
-[Introduction to Rex](http://preaction.github.io/Introduction-to-Rex/)
-[Import::Base](http://preaction.github.io/Import-Base-Talk/)
+* [Introduction to Rex](http://preaction.github.io/Introduction-to-Rex/)
+* [Import::Base](http://preaction.github.io/Import-Base-Talk/)
