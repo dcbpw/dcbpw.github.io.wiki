@@ -38,3 +38,8 @@ Stephen Belcher, **Intro to Git**
 -----
 
 [SpeakerDeck](https://speakerdeck.com/sycobuny/intro-to-git)
+
+-----
+bulk 88, **XSConfig - maintaining a landmine on CPAN**
+-----
+[XSConfig - maintaining a landmine on CPAN](https://onedrive.live.com/redir?resid=DCA201F1227DA3C2!363&authkey=!ANffkMsu7cWoPow&ithint=file%2cpdf)
