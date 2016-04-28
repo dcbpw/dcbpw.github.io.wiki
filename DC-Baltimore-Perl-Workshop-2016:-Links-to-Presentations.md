@@ -23,6 +23,14 @@ Leon Fayer, **Performance 101: So you want to use a database**
 
 [OmniTI blog: Using Writeable CTEs to Improve Performance](https://omniti.com/seeds/writable-ctes-improve-performance)
 
+
+-----
+
+David Bradford, **Debugging (and how to do less of it)**
+-----
+
+[Google Slides](https://docs.google.com/presentation/d/1qck7q3n74y8F7mucj8B-JL3oSgQhNelJE27wXNIQML0/pub)
+
 -----
 David Golden, **Practical Consistency**
 -----
